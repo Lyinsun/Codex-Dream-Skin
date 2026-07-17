@@ -109,6 +109,27 @@ existing active theme.
 
 To contribute a preset, see [`presets/README.md`](./presets/README.md).
 
+## Optional component extensions
+
+Dream Skin can also host removable sidecar components without modifying the
+official app or the base theme engine. The bundled
+[`Starlight Sidecar`](./extensions/starlight-sidecar/) example adds a brand
+header, home hero copy, suggestion-card styling, project entry, sidebar status,
+and decorative layers through its own manifest, loopback loader, and lifecycle.
+
+Install the abstract demo, or inject artwork you are allowed to use locally:
+
+```bash
+cd extensions/starlight-sidecar
+./scripts/install.sh
+./scripts/install.sh --image "/absolute/path/to/authorized-image.png"
+```
+
+The extension has its own [`SKILL.md`](./extensions/starlight-sidecar/SKILL.md),
+status/verification commands, LaunchAgent, and uninstall flow. Stopping or
+removing it leaves the base Dream Skin unchanged. Personal artwork is prepared
+inside the local installation directory and is never added to this repository.
+
 ## Image guidelines
 
 - PNG / JPEG / HEIC / TIFF / WebP (macOS readable)

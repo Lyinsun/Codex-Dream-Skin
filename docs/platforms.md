@@ -46,6 +46,19 @@
 | 客户部署提示词 | ✅ | ❌（可用 Mac 文案改写） |
 | 打客户 ZIP | ✅ `build-client-release.sh` | 手动压缩 `windows/` |
 
+## macOS 可选组件扩展
+
+`macos/extensions/starlight-sidecar/` 是独立于基础主题的可装卸扩展样例。它沿用已验证的 loopback CDP 连接，但拥有自己的 manifest、loader、LaunchAgent、安装目录和清理流程，可增加品牌区、Hero、建议卡皮肤、项目入口和装饰组件。停止或卸载扩展不会恢复或删除基础 Dream Skin。
+
+默认包只含程序化抽象图。个人素材可在本地安装时传入：
+
+```bash
+cd macos/extensions/starlight-sidecar
+./scripts/install.sh --image "/absolute/path/to/authorized-image.png"
+```
+
+自动化代理在操作这个扩展前应读取同目录的 `SKILL.md`；扩展不会自动重启 Codex，也不会修改官方应用、`app.asar`、签名、偏好设置或基础引擎。
+
 ## 自适应图像主题契约
 
 同一套主题配置在两个渲染器中使用相同的外观约定。只需要提供一张背景图，注入层就会在本机分析图像并生成协调的颜色、焦点和页面布局；不会上传图片，也不依赖外部 AI/API。

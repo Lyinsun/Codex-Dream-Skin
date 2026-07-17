@@ -1,6 +1,8 @@
 .DS_Store
 release/
 runtime/
+!extensions/starlight-sidecar/runtime/
+!extensions/starlight-sidecar/runtime/loader.mjs
 *.log
 *.tmp
 Codex Dream Skin Verification.png

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "starlight-sidecar",
+  "name": "Starlight Sidecar",
+  "version": "0.1.0",
+  "description": "A removable, configurable component-layer extension for Codex Dream Skin Studio.",
+  "protocol": {
+    "kind": "codex-dream-skin-sidecar",
+    "transport": "cdp-loopback-v1",
+    "target": "app://-/index.html",
+    "minimumDreamSkinVersion": "1.2.0"
+  },
+  "entrypoints": {
+    "style": "src/starlight-extension.css",
+    "runtime": "src/starlight-extension.js"
+  },
+  "assets": {
+    "wallpaper": "assets/starlight-wallpaper.jpg",
+    "runtimeWallpaper": "assets/starlight-wallpaper.jpg"
+  },
+  "ui": {
+    "brandName": "Starlight Codex",
+    "brandSubtitle": "星愿扩展 · CREATIVE PARTNER",
+    "sidebarSubtitle": "星愿组件扩展",
+    "statusText": "STARLIGHT ONLINE",
+    "eyebrow": "STARLIGHT · 灵感共创模式",
+    "headline": "今天想一起构建什么？",
+    "description": "把灵感写成代码，让工作流更轻盈。",
+    "projectPrefix": "选择项目 · ",
+    "badgeText": "STARLIGHT EXTENSION"
+  },
+  "capabilities": [
+    "sidebar.brand-overlay",
+    "sidebar.visual-states",
+    "home.brand-status",
+    "home.hero-copy",
+    "home.suggestion-cards",
+    "home.project-selector",
+    "composer.skin",
+    "decorations.polaroid",
+    "runtime.preloaded-art",
+    "runtime.target-events",
+    "runtime.route-observer",
+    "runtime.cleanup"
+  ],
+  "cleanup": {
+    "stateKey": "__STARLIGHT_DREAM_SKIN_EXTENSION__",
+    "styleId": "starlight-dream-skin-extension-style",
+    "rootClass": "starlight-ds-extension"
+  }
+}
